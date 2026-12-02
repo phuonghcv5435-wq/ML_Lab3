@@ -82,21 +82,39 @@ Nguồn dữ liệu sử dụng là Mall Customers Dataset, chứa thông tin v�
 
 ### 5.1. Dataset
 
-Bài thực hành sử dụng bộ dữ liệu Mall Customers Dataset.
+1. Thông tin bộ dữ liệu
+Tên bộ dữ liệu: Mall Customer Segmentation (Phân khúc khách hàng trung tâm thương mại).
+Nguồn dữ liệu: Kaggle.
+Tác giả chia sẻ: Vijay Choudhary.
+Đường dẫn: https://www.kaggle.com/datasets/vjchoudhary7/customer-segmentation-tutorial-in-python
+Nguồn tham khảo ban đầu: Khóa học Machine Learning A-Z trên Udemy.
+Số lượng mẫu: 200 khách hàng.
+Số lượng thuộc tính: 5.
+Định dạng dữ liệu: CSV.
+Quốc gia và địa điểm: Không được công bố cụ thể trong nguồn dữ liệu.
 
-Đây là bộ dữ liệu thường được sử dụng trong các bài toán phân khúc khách hàng, chứa thông tin cơ bản về khách hàng tại một trung tâm thương mại.
+2. Mô tả bộ dữ liệu
+Bộ dữ liệu Mall Customer Segmentation chứa thông tin của 200 khách hàng tại một trung tâm thương mại giả định, bao gồm các thông tin cơ bản như mã khách hàng, giới tính, độ tuổi, thu nhập hằng năm và điểm chi tiêu.
 
-Bộ dữ liệu cung cấp những đặc điểm có thể sử dụng để phân tích sự khác biệt giữa các khách hàng, đặc biệt là thu nhập và mức độ chi tiêu.
+Bộ dữ liệu được sử dụng để nghiên cứu và thực hành bài toán phân khúc khách hàng bằng các thuật toán học máy không giám sát (Unsupervised Learning).
 
-| Thuộc tính | Kiểu dữ liệu | Ý nghĩa |
-|---|---|---|
-| CustomerID | Integer | Mã định danh khách hàng |
-| Gender | Categorical | Giới tính khách hàng |
-| Age | Integer | Độ tuổi khách hàng |
-| Annual Income (k$) | Integer | Thu nhập hằng năm, đơn vị nghìn USD |
-| Spending Score (1-100) | Integer | Điểm chi tiêu từ 1 đến 100 |
+3. Các thuộc tính của bộ dữ liệu
+| STT | Thuộc tính | Ý nghĩa |
+| 1 | CustomerID | Mã định danh khách hàng |
+| 2 | Gender | Giới tính |
+| 3 | Age | Độ tuổi |
+| 4 |Annual Income (k$) | Thu nhập hằng năm (nghìn USD) |
+| 5 |Spending Score (1-100) | Điểm chi tiêu của khách hàng (từ 1 đến 100)|
 
-Trong đó, `CustomerID` chỉ dùng để định danh, không đưa vào tính toán khoảng cách khi phân cụm.
+4. Mục đích sử dụng
+Bộ dữ liệu được sử dụng để thực hiện bài toán phân cụm khách hàng, nhằm:
+Phân chia khách hàng thành các nhóm có đặc điểm tương đồng.
+Phân tích mối quan hệ giữa thu nhập và hành vi chi tiêu.
+Xác định các nhóm khách hàng tiềm năng.
+So sánh hiệu quả của các thuật toán phân cụm như K-Means, DBSCAN và Hierarchical Clustering.
+
+5. Lưu ý về nguồn gốc dữ liệu
+Nguồn Kaggle không cung cấp thông tin cụ thể về quốc gia hoặc địa điểm thực tế của trung tâm thương mại. Vì vậy, không thể xác định chính xác bộ dữ liệu thuộc quốc gia nào.
 
 ### 5.2. Thuật toán
 
