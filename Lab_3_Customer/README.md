@@ -40,8 +40,11 @@ Trong quá trình xây dựng mô hình, hai đặc trưng được lựa chọn
 ```text
 Lab_3_Customer/
 │
+├── .venv/
+│
 ├── data/
 │   └── raw/
+│       └── Mall_Customers.csv
 │
 ├── docs/
 │   └── description.md
@@ -53,13 +56,25 @@ Lab_3_Customer/
 │
 ├── results/
 │   ├── figures/
+│   │   ├── elbow_method.png
+│   │   ├── k_distance.png
+│   │   ├── kmeans_clustering.png
+│   │   ├── dbscan_clustering.png
+│   │   └── hierarchical_clustering.png
+│   │
 │   └── tables/
+│       └── kmeans_cluster_analysis.csv
 │
 ├── src/
+│   ├── __init__.py
+│   ├── data_preprocessing.py
+│   ├── clustering.py
+│   ├── evaluation.py
+│   └── visualization.py
 │
-├── requirements.txt
+├── .gitignore
 ├── README.md
-└── .gitignore
+└── requirements.txt
 ```
 
 ## 5. Các bước thực hiện
